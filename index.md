@@ -1,7 +1,7 @@
 
 *ClearIntelliSenseCache Reference*
 
-# [Go to the default page](topic\_000000000000002E.md)
+# [Go to the default page](topic\_000000000000002E)
 
 ---
 

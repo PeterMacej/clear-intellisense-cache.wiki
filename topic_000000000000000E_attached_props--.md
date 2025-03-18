@@ -4,16 +4,16 @@
 # Vsix Attached Properties
 
 The following tables list the members exposed by the 
-[Vsix](topic\_000000000000000E.md)
+[Vsix](topic\_000000000000000E)
 type.
 
 
 
 ## See Also
 
-[Vsix Class](topic\_000000000000000E.md)<br />
+[Vsix Class](topic\_000000000000000E)<br />
 
-[ClearIntelliSenseCache Namespace](topic\_0000000000000000.md)<br />
+[ClearIntelliSenseCache Namespace](topic\_0000000000000000)<br />
 
 
             

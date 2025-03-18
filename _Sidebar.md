@@ -4,7 +4,7 @@
 <li>
 
 [ClearIntelliSenseCache Reference](
-topic\_000000000000002E.md
+topic\_000000000000002E
 )
  
 <ul>
@@ -13,12 +13,12 @@ topic\_000000000000002E.md
 <ul>
 <li>
 
-[ClearIntelliSenseCache Namespace](topic\_0000000000000000.md)
+[ClearIntelliSenseCache Namespace](topic\_0000000000000000)
 
 <ul>
 <li>
 
-[ClearIntelliSenseCachePackage Class](topic\_0000000000000001.md)
+[ClearIntelliSenseCachePackage Class](topic\_0000000000000001)
 
 
 
@@ -48,13 +48,13 @@ topic\_000000000000002E.md
 
 <li>
 
-[Methods](topic\_0000000000000001_methods--.md)
+[Methods](topic\_0000000000000001_methods--)
 <ul>
 
 
 <li>
 
-[InitializeAsync Method](topic\_0000000000000002.md)
+[InitializeAsync Method](topic\_0000000000000002)
 
 </li>
 
@@ -81,7 +81,7 @@ topic\_000000000000002E.md
 
 <li>
 
-[ClearIntellisenseCommand Class](topic\_0000000000000003.md)
+[ClearIntellisenseCommand Class](topic\_0000000000000003)
 
 
 
@@ -111,13 +111,13 @@ topic\_000000000000002E.md
 
 <li>
 
-[Methods](topic\_0000000000000003_methods--.md)
+[Methods](topic\_0000000000000003_methods--)
 <ul>
 
 
 <li>
 
-[ExecuteAsync Method](topic\_0000000000000004.md)
+[ExecuteAsync Method](topic\_0000000000000004)
 
 </li>
 
@@ -144,7 +144,7 @@ topic\_000000000000002E.md
 
 <li>
 
-[PackageGuids Class](topic\_0000000000000016.md)
+[PackageGuids Class](topic\_0000000000000016)
 
 
 
@@ -183,13 +183,13 @@ topic\_000000000000002E.md
 
 <li>
 
-[Fields](topic\_0000000000000016_vars--.md)
+[Fields](topic\_0000000000000016_vars--)
 <ul>
 
 
 <li>
 
-[ClearIntelliSenseCache Field](topic\_0000000000000018.md)
+[ClearIntelliSenseCache Field](topic\_0000000000000018)
 
 </li>
 
@@ -199,7 +199,7 @@ topic\_000000000000002E.md
 
 <li>
 
-[ClearIntelliSenseCacheString Field](topic\_0000000000000017.md)
+[ClearIntelliSenseCacheString Field](topic\_0000000000000017)
 
 </li>
 
@@ -209,7 +209,7 @@ topic\_000000000000002E.md
 
 <li>
 
-[UICONTEXT\_EmptySolution Field](topic\_0000000000000026.md)
+[UICONTEXT\_EmptySolution Field](topic\_0000000000000026)
 
 </li>
 
@@ -219,7 +219,7 @@ topic\_000000000000002E.md
 
 <li>
 
-[UICONTEXT\_EmptySolutionString Field](topic\_0000000000000025.md)
+[UICONTEXT\_EmptySolutionString Field](topic\_0000000000000025)
 
 </li>
 
@@ -229,7 +229,7 @@ topic\_000000000000002E.md
 
 <li>
 
-[UICONTEXT\_NoSolution Field](topic\_0000000000000028.md)
+[UICONTEXT\_NoSolution Field](topic\_0000000000000028)
 
 </li>
 
@@ -239,7 +239,7 @@ topic\_000000000000002E.md
 
 <li>
 
-[UICONTEXT\_NoSolutionString Field](topic\_0000000000000027.md)
+[UICONTEXT\_NoSolutionString Field](topic\_0000000000000027)
 
 </li>
 
@@ -249,7 +249,7 @@ topic\_000000000000002E.md
 
 <li>
 
-[UICONTEXT\_SolutionBuilding Field](topic\_0000000000000024.md)
+[UICONTEXT\_SolutionBuilding Field](topic\_0000000000000024)
 
 </li>
 
@@ -259,7 +259,7 @@ topic\_000000000000002E.md
 
 <li>
 
-[UICONTEXT\_SolutionBuildingString Field](topic\_0000000000000023.md)
+[UICONTEXT\_SolutionBuildingString Field](topic\_0000000000000023)
 
 </li>
 
@@ -269,7 +269,7 @@ topic\_000000000000002E.md
 
 <li>
 
-[UICONTEXT\_SolutionExists Field](topic\_000000000000001A.md)
+[UICONTEXT\_SolutionExists Field](topic\_000000000000001A)
 
 </li>
 
@@ -279,7 +279,7 @@ topic\_000000000000002E.md
 
 <li>
 
-[UICONTEXT\_SolutionExistsAndFullyLoaded Field](topic\_0000000000000020.md)
+[UICONTEXT\_SolutionExistsAndFullyLoaded Field](topic\_0000000000000020)
 
 </li>
 
@@ -289,7 +289,7 @@ topic\_000000000000002E.md
 
 <li>
 
-[UICONTEXT\_SolutionExistsAndFullyLoadedString Field](topic\_000000000000001F.md)
+[UICONTEXT\_SolutionExistsAndFullyLoadedString Field](topic\_000000000000001F)
 
 </li>
 
@@ -299,7 +299,7 @@ topic\_000000000000002E.md
 
 <li>
 
-[UICONTEXT\_SolutionExistsAndNotBuildingAndNotDebugging Field](topic\_0000000000000022.md)
+[UICONTEXT\_SolutionExistsAndNotBuildingAndNotDebugging Field](topic\_0000000000000022)
 
 </li>
 
@@ -309,7 +309,7 @@ topic\_000000000000002E.md
 
 <li>
 
-[UICONTEXT\_SolutionExistsAndNotBuildingAndNotDebuggingString Field](topic\_0000000000000021.md)
+[UICONTEXT\_SolutionExistsAndNotBuildingAndNotDebuggingString Field](topic\_0000000000000021)
 
 </li>
 
@@ -319,7 +319,7 @@ topic\_000000000000002E.md
 
 <li>
 
-[UICONTEXT\_SolutionExistsString Field](topic\_0000000000000019.md)
+[UICONTEXT\_SolutionExistsString Field](topic\_0000000000000019)
 
 </li>
 
@@ -329,7 +329,7 @@ topic\_000000000000002E.md
 
 <li>
 
-[UICONTEXT\_SolutionHasMultipleProjects Field](topic\_000000000000001E.md)
+[UICONTEXT\_SolutionHasMultipleProjects Field](topic\_000000000000001E)
 
 </li>
 
@@ -339,7 +339,7 @@ topic\_000000000000002E.md
 
 <li>
 
-[UICONTEXT\_SolutionHasMultipleProjectsString Field](topic\_000000000000001D.md)
+[UICONTEXT\_SolutionHasMultipleProjectsString Field](topic\_000000000000001D)
 
 </li>
 
@@ -349,7 +349,7 @@ topic\_000000000000002E.md
 
 <li>
 
-[UICONTEXT\_SolutionHasSingleProject Field](topic\_000000000000001C.md)
+[UICONTEXT\_SolutionHasSingleProject Field](topic\_000000000000001C)
 
 </li>
 
@@ -359,7 +359,7 @@ topic\_000000000000002E.md
 
 <li>
 
-[UICONTEXT\_SolutionHasSingleProjectString Field](topic\_000000000000001B.md)
+[UICONTEXT\_SolutionHasSingleProjectString Field](topic\_000000000000001B)
 
 </li>
 
@@ -369,7 +369,7 @@ topic\_000000000000002E.md
 
 <li>
 
-[UICONTEXT\_SolutionOpening Field](topic\_000000000000002A.md)
+[UICONTEXT\_SolutionOpening Field](topic\_000000000000002A)
 
 </li>
 
@@ -379,7 +379,7 @@ topic\_000000000000002E.md
 
 <li>
 
-[UICONTEXT\_SolutionOpeningString Field](topic\_0000000000000029.md)
+[UICONTEXT\_SolutionOpeningString Field](topic\_0000000000000029)
 
 </li>
 
@@ -397,7 +397,7 @@ topic\_000000000000002E.md
 
 <li>
 
-[PackageIds Class](topic\_000000000000002B.md)
+[PackageIds Class](topic\_000000000000002B)
 
 
 
@@ -436,13 +436,13 @@ topic\_000000000000002E.md
 
 <li>
 
-[Fields](topic\_000000000000002B_vars--.md)
+[Fields](topic\_000000000000002B_vars--)
 <ul>
 
 
 <li>
 
-[ClearIntellisenseCommand Field](topic\_000000000000002D.md)
+[ClearIntellisenseCommand Field](topic\_000000000000002D)
 
 </li>
 
@@ -452,7 +452,7 @@ topic\_000000000000002E.md
 
 <li>
 
-[MyMenuGroup Field](topic\_000000000000002C.md)
+[MyMenuGroup Field](topic\_000000000000002C)
 
 </li>
 
@@ -470,7 +470,7 @@ topic\_000000000000002E.md
 
 <li>
 
-[Vsix Class](topic\_000000000000000E.md)
+[Vsix Class](topic\_000000000000000E)
 
 
 
@@ -509,13 +509,13 @@ topic\_000000000000002E.md
 
 <li>
 
-[Fields](topic\_000000000000000E_vars--.md)
+[Fields](topic\_000000000000000E_vars--)
 <ul>
 
 
 <li>
 
-[Author Field](topic\_0000000000000014.md)
+[Author Field](topic\_0000000000000014)
 
 </li>
 
@@ -525,7 +525,7 @@ topic\_000000000000002E.md
 
 <li>
 
-[Description Field](topic\_0000000000000011.md)
+[Description Field](topic\_0000000000000011)
 
 </li>
 
@@ -535,7 +535,7 @@ topic\_000000000000002E.md
 
 <li>
 
-[Id Field](topic\_000000000000000F.md)
+[Id Field](topic\_000000000000000F)
 
 </li>
 
@@ -545,7 +545,7 @@ topic\_000000000000002E.md
 
 <li>
 
-[Language Field](topic\_0000000000000012.md)
+[Language Field](topic\_0000000000000012)
 
 </li>
 
@@ -555,7 +555,7 @@ topic\_000000000000002E.md
 
 <li>
 
-[Name Field](topic\_0000000000000010.md)
+[Name Field](topic\_0000000000000010)
 
 </li>
 
@@ -565,7 +565,7 @@ topic\_000000000000002E.md
 
 <li>
 
-[Tags Field](topic\_0000000000000015.md)
+[Tags Field](topic\_0000000000000015)
 
 </li>
 
@@ -575,7 +575,7 @@ topic\_000000000000002E.md
 
 <li>
 
-[Version Field](topic\_0000000000000013.md)
+[Version Field](topic\_0000000000000013)
 
 </li>
 
@@ -585,160 +585,6 @@ topic\_000000000000002E.md
 </ul>
 
 </li>
-
-
-
-</li>
-
-
-
-</ul>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-</li>
-
-
-<li>
-
-[ClearIntelliSenseCache\.Properties Namespace](topic\_0000000000000007.md)
-
-<ul>
-<li>
-
-[Resources Class](topic\_0000000000000008.md)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<ul>
-
-
-<li>
-
-[Resources Constructor](topic\_0000000000000009.md)
-
-</li>
-
-
-
-
-</ul>
-
-
-
-<li>
-
-[Properties](topic\_0000000000000008_props--.md)
-<ul>
-
-
-<li>
-
-[Culture Property](topic\_000000000000000B.md)
-
-</li>
-
-
-
-
-
-<li>
-
-[DoYouWantToContinue Property](topic\_000000000000000C.md)
-
-</li>
-
-
-
-
-
-<li>
-
-[ResourceManager Property](topic\_000000000000000A.md)
-
-</li>
-
-
-
-
-
-<li>
-
-[ThisWillClearIntellisense Property](topic\_000000000000000D.md)
-
-</li>
-
-
-
-
-</ul>
-
-</li>
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -790,12 +636,166 @@ topic\_000000000000002E.md
 
 <li>
 
-[System\.Runtime\.CompilerServices Namespace](topic\_0000000000000005.md)
+[ClearIntelliSenseCache\.Properties Namespace](topic\_0000000000000007)
 
 <ul>
 <li>
 
-[IsExternalInit Class](topic\_0000000000000006.md)
+[Resources Class](topic\_0000000000000008)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<ul>
+
+
+<li>
+
+[Resources Constructor](topic\_0000000000000009)
+
+</li>
+
+
+
+
+</ul>
+
+
+
+<li>
+
+[Properties](topic\_0000000000000008_props--)
+<ul>
+
+
+<li>
+
+[Culture Property](topic\_000000000000000B)
+
+</li>
+
+
+
+
+
+<li>
+
+[DoYouWantToContinue Property](topic\_000000000000000C)
+
+</li>
+
+
+
+
+
+<li>
+
+[ResourceManager Property](topic\_000000000000000A)
+
+</li>
+
+
+
+
+
+<li>
+
+[ThisWillClearIntellisense Property](topic\_000000000000000D)
+
+</li>
+
+
+
+
+</ul>
+
+</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</li>
+
+
+
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</li>
+
+
+<li>
+
+[System\.Runtime\.CompilerServices Namespace](topic\_0000000000000005)
+
+<ul>
+<li>
+
+[IsExternalInit Class](topic\_0000000000000006)
 
 
 
